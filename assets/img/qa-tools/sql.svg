@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#082a33"/>
+  <ellipse cx="300" cy="115" rx="70" ry="24" fill="#00758F"/>
+  <path d="M230 115 v70 a70 24 0 0 0 140 0 v-70" fill="#00758F"/>
+  <path d="M230 115 a70 24 0 0 0 140 0" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.6"/>
+  <path d="M230 150 a70 24 0 0 0 140 0" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.6"/>
+  <text x="300" y="300" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">SQL / DB</text>
+  <text x="300" y="343" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#8fd3e0" text-anchor="middle">Data Validation</text>
+</svg>

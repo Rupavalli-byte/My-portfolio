@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#33110f"/>
+  <rect x="240" y="120" width="30" height="70" fill="#D22128"/>
+  <rect x="285" y="95" width="30" height="95" fill="#D22128"/>
+  <rect x="330" y="140" width="30" height="50" fill="#D22128"/>
+  <text x="300" y="290" font-family="Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">JMeter</text>
+  <text x="300" y="335" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#f0a0a0" text-anchor="middle">Performance Testing</text>
+</svg>

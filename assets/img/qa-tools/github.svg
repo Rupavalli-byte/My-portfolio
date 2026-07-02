@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#1b1f24"/>
+  <circle cx="300" cy="150" r="72" fill="#F05033"/>
+  <circle cx="278" cy="135" r="10" fill="#ffffff"/>
+  <circle cx="322" cy="135" r="10" fill="#ffffff"/>
+  <circle cx="300" cy="180" r="10" fill="#ffffff"/>
+  <path d="M278 145 v10 a22 22 0 0 0 44 0 v-10" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <text x="300" y="295" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">Git &amp; GitHub</text>
+  <text x="300" y="338" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#f2a794" text-anchor="middle">Version Control</text>
+</svg>

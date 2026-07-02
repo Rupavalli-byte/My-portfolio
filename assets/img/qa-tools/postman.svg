@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#2c1a12"/>
+  <circle cx="300" cy="160" r="80" fill="#FF6C37"/>
+  <circle cx="300" cy="160" r="42" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <line x1="300" y1="160" x2="345" y2="115" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <text x="300" y="300" font-family="Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">Postman</text>
+  <text x="300" y="345" font-family="Poppins, Arial, sans-serif" font-size="26" fill="#ffb599" text-anchor="middle">API Testing</text>
+</svg>
